@@ -7,6 +7,26 @@ I recently returned to school to retrain for a career in environmental science a
 * Interdisciplinary Bachelor of Science in Restoration Ecology, Magna Cum Laude, City University of New York, 2025
 
 ### Course Projects
+I believe this Restored Urban Grassland Created Bird Habitat...<br>
+... but my [Data Analysis](portfolio_posts/06_Final_Project_Portfolio_Post.html) Doesn't Show It
+####
+<img 
+src="/img/correlation matrix.png"
+alt="Correlation matrix between vegetation change and Savannah Sparrow counts">
+
+Could I find a positive correlation between increased NDVI and counts of Savannah Sparrow (i>Passerculus sandwichensis</i>) at Shirley Chisholm State Park, a 407-acre restored grassland on the Brooklyn waterfront? For decades before becoming a park, the site was two massive landfills. In 2002, it was capped and from 2004 – 2009 over [35,000 trees, shrubs, and native grasses were planted](https://parks.ny.gov/visit/state-parks/shirley-chisholm-state-park). It took another ten years for the park to open to the public in a phased opening from 2019 - 2021.
+
+Grassland birds are the most endangered group of birds due to habitat loss (Rosenberg et al., 2019). New York City recently had an exciting example of the potential of restored urban grasslands to address this problem when three pairs of Sedge Wrens (<i>Cistothorus stellaris</i>), a state threatened bird that never nests on the coast, successfully bred in NYC for the first time in 60 years in Freshkills Park, a restored grassland in Staten Island that was once the world's largest landfill (Ramírez-Garofalo et al., 2021).
+
+I hypothesized that I would find an increase in NDVI and an increase in Savannah Sparrow counts and that these would be correlated. However, I found no increase in NDVI, no increase in Savannah Sparrow counts, and no correlation. The problem was, that I was limited to bird observation data from 2021-2025 after the park opened to the public, which I tried to compare to NDVI of the same period. But, the biggest NDVI change was likely from 2004 to sometime before the park opened. So, I was comparing apples and oranges. Furthermore, my geographic area and number of years for the raster analysis were both pretty small.
+
+[Read the full post](portfolio_posts/06_Final_Project_Portfolio_Post.html
+
+
+
+
+
+
 
 #### Interactive Migration Map of Least Sandpiper <i>Calidris minutilla</i>
 [See the code](portfolio_posts/Least_Sandpiper_Code.html)
