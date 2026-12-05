@@ -7,8 +7,8 @@ I recently returned to school to retrain for a career in environmental science a
 * Interdisciplinary Bachelor of Science in Restoration Ecology, Magna Cum Laude, City University of New York, 2025
 
 ### Course Projects
-#### I believe this Restored Urban Grassland Created Bird Habitat...<br>
-... but my [Data Analysis](portfolio_posts/06_Final_Project_Portfolio_Post.html) Doesn't Show It
+#### I believe this Restored Urban Grassland Created Bird Habitat...
+#### ... but my [Data Analysis](portfolio_posts/06_Final_Project_Portfolio_Post.html) Doesn't Show It
 
 <img 
 src="/img/correlation_matrix_sparrows.jpg"
