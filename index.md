@@ -20,7 +20,7 @@ Grassland birds are the most endangered group of birds due to habitat loss (Rose
 
 I hypothesized that I would find an increase in NDVI and an increase in Savannah Sparrow counts and that these would be correlated. However, I found no increase in NDVI, no increase in Savannah Sparrow counts, and no correlation. The problem was, that I was limited to bird observation data from 2021-2025 after the park opened to the public, which I tried to compare to NDVI of the same period. But, the biggest NDVI change was likely from 2004 to sometime before the park opened. So, I was comparing apples and oranges. Furthermore, my geographic area and number of years for the raster analysis were both pretty small.
 
-[Read the full post](portfolio_posts/06_Final_Project_Portfolio_Post.html
+[Read the full post](portfolio_posts/06_Final_Project_Portfolio_Post.html)
 
 
 
