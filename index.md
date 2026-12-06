@@ -12,7 +12,7 @@ I recently returned to school to retrain for a career in environmental science a
 
 <img src="/img/savespa_iNat_CC0_steve_b.jpeg" alt="Savannah Sparrow" width="50%">
 Photo: @stevestevens (iNaturalist / CC0)
-<img src="../img/SCSP_and_Manhattan_twilight_Dec_2024_AHH_ crop2.jpg" width="50%">
+<img src="/img/SCSP_and_Manhattan_twilight_Dec_2024_AHH_ crop2.jpg" width="50%">
 Photo: Adelia Honeywood
 
 Could I find a positive correlation between increased NDVI and counts of Savannah Sparrow (<i>Passerculus sandwichensis</i>) at Shirley Chisholm State Park, a 407-acre restored grassland on the Brooklyn waterfront? For decades before becoming a park, the site was two massive landfills. In 2002, it was capped and from 2004 – 2009 over [35,000 trees, shrubs, and native grasses were planted](https://parks.ny.gov/visit/state-parks/shirley-chisholm-state-park). It took another ten years for the park to open to the public in a phased opening from 2019 - 2021.
