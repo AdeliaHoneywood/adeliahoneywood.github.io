@@ -10,7 +10,7 @@ I recently returned to school to retrain for a career in environmental science a
 #### I believe this Restored Urban Grassland Created Bird Habitat...
 #### ... but my [Data Analysis](portfolio_posts/06_Final_Project_Portfolio_Post.html) Doesn't Show It
 
-<img src="/img/savespa_iNat_CCBYNC40_steve_b.jpeg" alt="Savannah Sparrow">
+<img src="/img/savespa_iNat_CC0_steve_b.jpeg" alt="Savannah Sparrow">
 #Photo: @stevestevens (iNaturalist / CC0) 
 
 Could I find a positive correlation between increased NDVI and counts of Savannah Sparrow (<i>Passerculus sandwichensis</i>) at Shirley Chisholm State Park, a 407-acre restored grassland on the Brooklyn waterfront? For decades before becoming a park, the site was two massive landfills. In 2002, it was capped and from 2004 – 2009 over [35,000 trees, shrubs, and native grasses were planted](https://parks.ny.gov/visit/state-parks/shirley-chisholm-state-park). It took another ten years for the park to open to the public in a phased opening from 2019 - 2021.
