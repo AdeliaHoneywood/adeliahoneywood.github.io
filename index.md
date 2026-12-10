@@ -1,10 +1,5 @@
 #### A little about me
-I recently returned to school to retrain for a career in environmental science and completed a second bachelor’s degree at City University of New York where I designed an interdisciplinary degree in restoration ecology. I am now enrolled in the graduate certificate program in Earth Data Analytics at CU Boulder’s EarthLab. 
-
-#### Education  
-* Professional Graduate Certificate in Earth Data Analytics, through the University of Colorado, Boulder, projected completion Summer 2027.
-* Masters of Natural Resource Stewardship, Colorado State University, projected completion Summer 2028.  
-* Interdisciplinary Bachelor of Science in Restoration Ecology, Magna Cum Laude, City University of New York, 2025
+I recently returned to school to retrain for a career in environmental science and completed a second bachelor’s degree at City University of New York where I designed an interdisciplinary environmental science degree in restoration ecology. I am now enrolled in the graduate certificate program in Earth Data Analytics at CU Boulder’s EarthLab. 
 
 ### Earth Data Analytics Course Projects
 #### [Savannah Sparrow counts in a restored urban grassland in New York City](portfolio_posts/06_Final_Project_Portfolio_Post.html)
