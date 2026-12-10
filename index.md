@@ -22,7 +22,7 @@ I hypothesized that I would find an increase in NDVI and an increase in Savannah
 
 
 #### Interactive Migration Map of Least Sandpiper <i>Calidris minutilla</i>
-Use the slider on the map below to change the month
+Use the slider on the map below to change the month<br>
 [See the code](portfolio_posts/Least_Sandpiper_Code.html)
 <embed type="text/html" src="portfolio_posts/migration_carto_demo_adelia.html" width="800" height="800">
 
