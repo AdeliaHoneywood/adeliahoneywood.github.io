@@ -2,24 +2,6 @@
 I recently returned to school to retrain for a career in environmental science and completed a second bachelor’s degree at City University of New York where I designed an interdisciplinary environmental science degree in restoration ecology. I am now enrolled in the graduate certificate program in Earth Data Analytics at CU Boulder’s EarthLab. 
 
 ### Earth Data Analytics Course Projects
-#### [Savannah Sparrow counts in a restored urban grassland in New York City](portfolio_posts/06_Final_Project_Portfolio_Post.html)
-
-<img src="/img/savespa_iNat_CC0_steve_b.jpeg" alt="Savannah Sparrow">
-Photo: @stevestevens (iNaturalist / CC0)
-
-Could I find a positive correlation between increased NDVI and counts of Savannah Sparrow (<i>Passerculus sandwichensis</i>) at Shirley Chisholm State Park, a 407-acre restored grassland on the Brooklyn waterfront? For decades before becoming a park, the site was two massive landfills. In 2002, it was capped and from 2004 – 2009 over [35,000 trees, shrubs, and native grasses were planted](https://parks.ny.gov/visit/state-parks/shirley-chisholm-state-park). It took another ten years for the park to open to the public in a phased opening from 2019 - 2021.
-
-Grassland birds are the most endangered group of birds due to habitat loss (Rosenberg et al., 2019). New York City recently had an exciting example of the potential of restored urban grasslands to address this problem when three pairs of Sedge Wrens (<i>Cistothorus stellaris</i>), a state threatened bird that never nests on the coast, successfully bred in NYC for the first time in 60 years in Freshkills Park, a restored grassland in Staten Island that was once the world's largest landfill (Ramírez-Garofalo et al., 2021).
-
-I hypothesized that I would find an increase in NDVI and an increase in Savannah Sparrow counts and that these would be correlated. However, I found no increase in NDVI, no increase in Savannah Sparrow counts, and no correlation. The problem was, that I was limited to bird observation data from 2021-2025 after the park opened to the public, which I tried to compare to NDVI of the same period. But, the biggest NDVI change was likely from 2004, when restoration started, to sometime before the park opened. Furthermore, my geographic area and number of years for the raster analysis were both pretty small.
-
-[Read the full post](portfolio_posts/06_Final_Project_Portfolio_Post.html)
-
-
-
-
-
-
 
 #### Interactive Migration Map of Least Sandpiper <i>Calidris minutilla</i>
 Use the slider on the map below to change the month<br>
@@ -52,6 +34,19 @@ The data for this graph was collected from [Climate Data Online](https://www.ncd
 According to the National Park Service, [Jamaica Bay has lost 72% of its coastal salt marsh](https://www.nps.gov/im/ncbn/jamaica-bay.htm) in the last 100 years. Climate change induced effects such as rising sea levels, increased frequency and intensity of storm events, and increased coastal flooding have contributed to the erosion of salt marsh and its replacement by open water. 
 
 [See code and full post](portfolio_posts/Jamaica_Bay_Climate_Trend.html)
+
+#### [Savannah Sparrow counts in a restored urban grassland in New York City](portfolio_posts/06_Final_Project_Portfolio_Post.html)
+
+<img src="/img/savespa_iNat_CC0_steve_b.jpeg" alt="Savannah Sparrow">
+Photo: @stevestevens (iNaturalist / CC0)
+
+Could I find a positive correlation between increased NDVI and counts of Savannah Sparrow (<i>Passerculus sandwichensis</i>) at Shirley Chisholm State Park, a 407-acre restored grassland on the Brooklyn waterfront? For decades before becoming a park, the site was two massive landfills. In 2002, it was capped and from 2004 – 2009 over [35,000 trees, shrubs, and native grasses were planted](https://parks.ny.gov/visit/state-parks/shirley-chisholm-state-park). It took another ten years for the park to open to the public in a phased opening from 2019 - 2021.
+
+Grassland birds are the most endangered group of birds due to habitat loss (Rosenberg et al., 2019). New York City recently had an exciting example of the potential of restored urban grasslands to address this problem when three pairs of Sedge Wrens (<i>Cistothorus stellaris</i>), a state threatened bird that never nests on the coast, successfully bred in NYC for the first time in 60 years in Freshkills Park, a restored grassland in Staten Island that was once the world's largest landfill (Ramírez-Garofalo et al., 2021).
+
+I hypothesized that I would find an increase in NDVI and an increase in Savannah Sparrow counts and that these would be correlated. However, I found no increase in NDVI, no increase in Savannah Sparrow counts, and no correlation. The problem was, that I was limited to bird observation data from 2021-2025 after the park opened to the public, which I tried to compare to NDVI of the same period. But, the biggest NDVI change was likely from 2004, when restoration started, to sometime before the park opened. Furthermore, my geographic area and number of years for the raster analysis were both pretty small.
+
+[Read the full post](portfolio_posts/06_Final_Project_Portfolio_Post.html)
 
 #### My first project using Python
 Map of Prospect Park in Brooklyn, NY
